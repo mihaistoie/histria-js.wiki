@@ -6,9 +6,9 @@ By default Histria framework adds:
 
 ## Primary Key
 
-* "primaryKey": ["code"]
-* "primaryKey": ["firstName", "lastName"]
-*  Not specified  ("primaryKey": ["id"])
+* Single field primary key "primaryKey": ["code"]
+* Multiple field primary key "primaryKey": ["firstName", "lastName"]
+* Not specified, uses "id" as primary key     "primaryKey": ["id"])
 
 
 
