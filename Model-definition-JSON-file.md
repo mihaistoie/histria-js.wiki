@@ -1,3 +1,11 @@
+## Structure
+{
+   "name": "Customer",
+   "primaryKey": ["id"],
+   "indexes": [],
+   "properties": {},
+   "relations": {},
+} 
 ## Id 
 
 By default Histria framework adds:   
