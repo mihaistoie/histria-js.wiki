@@ -2,7 +2,7 @@
 * One to one reference
 
 Reference by code
-```application/json
+```javascript
  {
     "type": "object",
     "name": "employee",    
@@ -23,7 +23,7 @@ Reference by code
 
 Reference by id
 
-```
+```javascript
 {
     "type": "object",
     "name": "employee",    
@@ -34,6 +34,9 @@ Reference by id
             "type": "association",
             "model": "department",
             "multiplicity": "one"
+            //"localFields": ["departmentId"],
+            //"foreignFields": ["id"]
+
         }
     }
 }
