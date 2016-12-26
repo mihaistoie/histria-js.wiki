@@ -2,8 +2,8 @@
 * One to one reference
 
 Reference by code
-```
-   
+```application/json
+ {
     "type": "object",
     "name": "employee",    
     "properties": { },    
