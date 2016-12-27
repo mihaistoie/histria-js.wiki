@@ -12,7 +12,6 @@ Reference by code
             "title": "Department",
             "type": "hasOne",
             "model": "department",
-            "multiplicity": "one",
             "localFields": ["departmentCode"],
             "foreignFields": ["code"]
         }
@@ -31,9 +30,8 @@ Reference by id
     "relations": {
         "department": {
             "title": "Department",
-            "type": "association",
+            "type": "hasOne",
             "model": "department",
-            "multiplicity": "hasOne"
             //"localFields": ["departmentId"],
             //"foreignFields": ["id"]
 
