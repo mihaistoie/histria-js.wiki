@@ -11,6 +11,7 @@ Reference by code
         "department": {
             "title": "Department",
             "type": "hasOne",
+            "aggregationKind": "none",
             "model": "department",
             "localFields": ["departmentCode"],
             "foreignFields": ["code"]
@@ -31,10 +32,10 @@ Reference by id
         "department": {
             "title": "Department",
             "type": "hasOne",
-            "model": "department",
+            "model": "department"
             //"localFields": ["departmentId"],
-            //"foreignFields": ["id"]
-
+            //"foreignFields": ["id"],
+            //"aggregationKind": "none"
         }
     }
 }
