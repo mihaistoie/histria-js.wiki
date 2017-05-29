@@ -1,5 +1,5 @@
 
-* [One to one reference](cc)
+* [One to one reference](One-To-One-Relationships#one-to-one-reference)
 * One to one aggregation
 
 ## One to one reference
