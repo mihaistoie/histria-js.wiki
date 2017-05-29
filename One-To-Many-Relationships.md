@@ -3,6 +3,8 @@
 
 ## One To Many Composition
 
+![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/order-orderitem.png)
+
 ```json
 {
     "type": "object",
@@ -46,6 +48,8 @@
 ```
 
 ## One To Many Aggregation
+
+![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/cd-song.png)
 
 ```json
 {
