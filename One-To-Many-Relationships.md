@@ -3,6 +3,48 @@
 
 ## One To Many Composition
 
+```json
+{
+    "type": "object",
+    "name": "order",
+    "nameSpace": "compositions",
+    "properties": {
+        "totalAmount": {
+            "type": "number",
+            "default": 0
+        }
+    },
+    "relations": {
+        "items": {
+            "type": "hasMany",
+            "model": "orderItem",
+            "aggregationKind": "composite",
+            "invRel": "order"
+        }
+    }
+}
+
+{
+    "type": "object",
+    "name": "orderItem",
+    "nameSpace": "compositions",
+    "properties": {
+        "amount": {
+            "type": "number",
+            "default": 0
+        }
+    },
+    "relations": {
+        "order": {
+            "type": "belongsTo",
+            "model": "order",
+            "aggregationKind": "composite",
+            "invRel": "items"
+        }
+    }
+}
+```
+
 ## One To Many Aggregation
 
 ```json
