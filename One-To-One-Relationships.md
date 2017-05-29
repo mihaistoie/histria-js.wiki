@@ -11,20 +11,29 @@
 ```json
 {
     "type": "object",
-    "name": "employee",    
-    "properties": { },    
+    "name": "car",
+    "nameSpace": "compositions",
+    "properties": {
+        "engineChangedHits": {
+            "type": "integer",
+            "default": 0
+        },
+        "engineName": {
+            "type": "string"
+        }
+        
+    },
     "relations": {
-        "department": {
-            "title": "Department",
+        "engine": {
             "type": "hasOne",
-            "model": "department",
-            "aggregationKind": "none"
+            "model": "engine",
+            "aggregationKind": "composite",
+            "invRel": "car"
         }
     }
 }
 ```
 
-## One to one composition
 
 ## One to one aggregation
 
