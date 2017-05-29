@@ -10,7 +10,7 @@
         "department": {
             "title": "Department",
             "type": "hasOne",
-            "model": "department"
+            "model": "department",
             "aggregationKind": "none"
         }
     }
