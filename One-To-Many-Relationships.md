@@ -1,3 +1,6 @@
-* [One to many reference](One-To-Many-Relationships#one-to-one-reference)
-* [One to many composition](One-To-Many-Relationships#one-to-one-composition)
-* [One to many aggregation](One-To-Many-Relationships#one-to-one-aggregation)
+* [One to many composition](One-To-Many-Relationships#one-to-many-composition)
+* [One to many aggregation](One-To-Many-Relationships#one-to-many-aggregation)
+
+## One To Many Composition
+
+## One To Many Aggregation
