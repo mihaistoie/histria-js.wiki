@@ -106,4 +106,4 @@
 
 ```
 
-Back to [Many-To-Many Relationships](./Many-To-Many-Relationships)
+[Back to Modeling Entity Relationships](./Modeling-Entity-Relationships)
