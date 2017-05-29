@@ -1,6 +1,8 @@
 
 * [One to one reference](One-To-One-Relationships#one-to-one-reference)
-* One to one aggregation
+* [One to one composition](One-To-One-Relationships#one-to-one-composition)
+* [One to one aggregation](One-To-One-Relationships#one-to-one-aggregation)
+
 
 ## One to one reference
 
@@ -21,4 +23,8 @@
     }
 }
 ```
+
+## One to one composition
+
+## One to one aggregation
 
