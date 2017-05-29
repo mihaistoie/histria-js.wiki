@@ -11,17 +11,27 @@
 ```json
 {
     "type": "object",
+    "name": "employee",    
+    "properties": { },    
+    "relations": {
+        "department": {
+            "title": "Department",
+            "type": "hasOne",
+            "model": "department",
+            "aggregationKind": "none"
+        }
+    }
+}
+```
+
+## One to one composition
+
+```json
+{
+    "type": "object",
     "name": "car",
     "nameSpace": "compositions",
     "properties": {
-        "engineChangedHits": {
-            "type": "integer",
-            "default": 0
-        },
-        "engineName": {
-            "type": "string"
-        }
-        
     },
     "relations": {
         "engine": {
@@ -29,6 +39,25 @@
             "model": "engine",
             "aggregationKind": "composite",
             "invRel": "car"
+        }
+    }
+}
+
+{
+    "type": "object",
+    "name": "engine",
+    "nameSpace": "compositions",
+    "properties": {
+        "name": {
+            "type": "string"
+        }
+    },
+    "relations": {
+        "car": {
+            "type": "belongsTo",
+            "model": "car",
+            "aggregationKind": "composite",
+            "invRel": "engine"
         }
     }
 }
