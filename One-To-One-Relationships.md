@@ -1,4 +1,8 @@
-* One to one reference
+
+* [One to one reference](cc)
+* One to one aggregation
+
+## One to one reference
 
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/employee-departament.png)
 
