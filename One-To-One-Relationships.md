@@ -1,5 +1,6 @@
 * One to one reference
 
+![Class Diagram](https://github.com/mihaistoie/histria-js/blob/master/img/employee-departament.png|alt=octocat)
 
 ```json
 {
