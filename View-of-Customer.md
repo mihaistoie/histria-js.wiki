@@ -1,7 +1,7 @@
 * [Class Diagram](View-of-Customer#class-diagram)
 * [Declaring Customer entity)](View-of-Customer#class-diagram)
 * [Declaring the view of Customer](View-of-Customer#class-diagram)
-* [Coding the rule that calculate "Full name"](View-of-Customer#class-diagram)
+* [Coding the rule that calculate "Full name"](View-of-Customer#coding-the-rule-that-calculate-full-name)
 
 ## Class diagram
 
