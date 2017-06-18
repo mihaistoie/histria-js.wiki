@@ -110,6 +110,7 @@ await viewOfCustomer.setCustomer(customer);
 await customer.setFirstName('John');
 await customer.setLastName('Doe');
 ``` 
+Serialization of `viewOfCustomer`:
 
 ```json
 {
