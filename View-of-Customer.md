@@ -2,7 +2,7 @@
 * [Declaring Customer entity](View-of-Customer#declaring-customer-entity)
 * [Declaring the view of Customer](View-of-Customer#declaring-the-view-of-customer)
 * [Coding the rule that calculate "Full name"](View-of-Customer#coding-the-rule-that-calculate-full-name)
-* [Json Serialization for view of Customer](View-of-Customer#json-serialization)
+* [Json Serialization for view of Customer](View-of-Customer#json-serialization-for-view-of-customer)
 
 ## Class diagram
 
