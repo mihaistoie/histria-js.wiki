@@ -101,6 +101,24 @@ Pattern :
 }
 ```
 
+Example of serialization: 
+
+```typescript
+    let viewOfCustomer = await transaction.create<CustomerView>(CustomerView);
+    let customer = await transaction.create<Customer>(Customer);
+    await viewOfCustomer.setCustomer(customer);
+    await customer.setFirstName('John');
+    await customer.setLastName('Doe');
+``` 
+
+```json
+{
+    "fullName": "John DOE",
+    "firstName": "John",
+    "lastName": "Doe"
+}
+``` 
+
 
 
 
