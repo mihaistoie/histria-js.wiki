@@ -91,4 +91,15 @@ export class CustomerViewRules {
 ## Json Serialization
 
 
+```json
+{
+    "properties": {
+        "fullName",
+        "customer.firstName",
+        "customer.lastName"
+    }
+}
+```
+
+
 [Back to Declaring a view of a persistent entity](./Declaring-a-view-of-a-persistent-entity)
