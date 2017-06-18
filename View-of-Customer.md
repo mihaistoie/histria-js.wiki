@@ -7,7 +7,27 @@
 
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/viewofcustomer.png)
 
-## Declaring Customer entity 
+## Declaring Customer entity
+
+File `customer.json` :
+
+```json
+{
+    "name": "customer",
+    "type": "object",
+    "nameSpace": "customer-view-sample",
+    "properties": {
+        "firstName": {
+            "title": "First Name",
+            "type": "string"
+        },
+        "lastName": {
+            "title": "Last Name",
+            "type": "string"
+        }
+    }
+}
+```
 ## Declaring the view of Customer
 ## Coding the rule that calculate "Full name"
 
