@@ -1,9 +1,15 @@
 * [Class Diagram](View-of-Customer#class-diagram)
-* [One to many aggregation](One-To-Many-Relationships#one-to-many-aggregation)
+* [Declaring Customer entity)](View-of-Customer#class-diagram)
+* [Declaring the view of Customer](View-of-Customer#class-diagram)
+* [Coding the rule that calculate "Full name"](View-of-Customer#class-diagram)
 
 ## Class diagram
 
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/viewofcustomer.png)
+
+## Declaring Customer entity 
+## Declaring the view of Customer
+## Coding the rule that calculate "Full name"
 
 
 [Back to Declaring a view of a persistent entity](./Declaring-a-view-of-a-persistent-entity)
