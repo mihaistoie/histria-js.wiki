@@ -93,11 +93,11 @@ export class CustomerViewRules {
 
 ```json
 {
-    "properties": {
+    "properties": [
         "fullName",
         "customer.firstName",
         "customer.lastName"
-    }
+    ]
 }
 ```
 
