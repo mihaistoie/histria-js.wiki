@@ -1,3 +1,6 @@
+Class diagram:
+
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/viewofcustomer.png)
 
-[Back to Modeling Entity Relationships](./Modeling-Entity-Relationships)
+
+[Back to Declaring a view of a persistent entity](./Declaring-a-view-of-a-persistent-entity)
