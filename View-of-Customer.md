@@ -88,5 +88,7 @@ export class CustomerViewRules {
 }
 
 ```
+## Json Serialization
+
 
 [Back to Declaring a view of a persistent entity](./Declaring-a-view-of-a-persistent-entity)
