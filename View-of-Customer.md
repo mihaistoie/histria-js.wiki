@@ -29,6 +29,36 @@ File `customer.json` :
 }
 ```
 ## Declaring the view of Customer
+
+File `customer-view.json` :
+
+```json
+{
+    "name": "customerView",
+    "type": "object",
+    "view": true,
+    "nameSpace": "customer-view-sample",
+    "properties": {
+        "fullName": {
+            "title": "FullName Name",
+            "type": "string"
+        }
+    },
+    "relations": {
+        "customer": {
+            "type": "hasOne",
+            "model": "customer",
+            "aggregationKind": "composite"
+        }
+    },
+    "states": {
+        "fullName": {
+            "isReadOnly": true
+        }
+    }
+}
+```
+
 ## Coding the rule that calculate "Full name"
 
 
