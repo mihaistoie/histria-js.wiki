@@ -75,9 +75,9 @@ export class CustomerViewRules {
     @title(CustomerView, 'Calculate:  FullName = FirstName + LastName')
     static async updateFullName(viewOfCustomer: CustomerView, customer: Customer): Promise<void> {
         if (customer) {
-            let fn = customer.firstName;
-            let ln = customer.lastName;
-            let fullName = [];
+            const fn = customer.firstName;
+            const ln = customer.lastName;
+            const fullName = [];
             if (fn) fullName.push(fn);
             if (ln) fullName.push(ln.toUpperCase());
             await viewOfCustomer.setFullName(fullName.join(' '));
