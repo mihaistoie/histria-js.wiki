@@ -64,11 +64,11 @@ File `customer-view.json` :
 ```typescript
 export class CustomerViewRules {
     @propChanged(CustomerView, 'customer.firstName', 'customer.lastName')
-    static async userNameChanged(viewOfCustomer: CustomerView, user: Customer, eventInfo: any): Promise<void> {
+    static async customerNameChanged(viewOfCustomer: CustomerView, user: Customer, eventInfo: any): Promise<void> {
         await CustomerViewRules.updateFullName(viewOfCustomer, user)
     }
     @propChanged(CustomerView, 'customer')
-    static async userChanged(viewOfCustomer: CustomerView, eventInfo: any, newValue: Customer, oldValue: Customer): Promise<void> {
+    static async customerChanged(viewOfCustomer: CustomerView, eventInfo: any, newValue: Customer, oldValue: Customer): Promise<void> {
         await CustomerViewRules.updateFullName(viewOfCustomer, newValue)
     }
     @title(CustomerView, 'Calculate:  FullName = FirstName + LastName')
@@ -85,6 +85,7 @@ export class CustomerViewRules {
         }
     }
 }
+
 ```
 
 [Back to Declaring a view of a persistent entity](./Declaring-a-view-of-a-persistent-entity)
