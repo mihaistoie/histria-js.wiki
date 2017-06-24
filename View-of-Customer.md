@@ -119,8 +119,4 @@ Serialization of `viewOfCustomer`:
     "lastName": "Doe"
 }
 ``` 
-
-
-
-
-[Back to Declaring a view of a persistent entity](./Declaring-a-view-of-a-persistent-entity)
+See [Json serialization by example](./Json-serialization) of a persistent entity](./Declaring-a-view-of-a-persistent-entity)
