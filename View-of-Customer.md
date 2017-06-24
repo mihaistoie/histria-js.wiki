@@ -120,3 +120,6 @@ Serialization of `viewOfCustomer`:
 }
 ``` 
 See [Json serialization by example](./JSON-Serialization) 
+
+
+Back to Declaring a view of a persistent entity
