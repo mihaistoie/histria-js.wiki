@@ -83,7 +83,7 @@ Pattern:
         "name",
         {
             "engine": "engine",
-            "$ref": '#/definitions/engine'
+            "$ref": "#/definitions/engine"
         }
     ],
     "definitions" : {
