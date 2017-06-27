@@ -5,7 +5,7 @@
 
 ```json
 {
-    properties: [
+    "properties": [
         "id",
         "name",
         { "engineId": "engineId" }
