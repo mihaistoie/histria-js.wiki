@@ -22,6 +22,22 @@ Result:
     "engineId": 255,
     "engineCode": "FDX15PIU"
 }
+```
+Pattern:
+```json
+{
+    "properties": [
+        "name",
+        "engine.code"
+    ]
+}
+```
+Result: 
+```json
+{
+    "name": "Renault Clio III",
+    "code": "FDX15PIU"
+}
 
 ```
 
