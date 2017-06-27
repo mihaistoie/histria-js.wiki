@@ -3,6 +3,20 @@
 ## One to one composition
 ### Class Diagram
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/car-engine.png)
+### Data
+
+```json
+{
+    "id": 100,
+    "name": "Renault Clio III",
+    "engineId": 255,
+    "engine": {
+        "id": 255,
+        "code": "FDX15PIU"
+    } 
+}
+```
+
 ### JSON Serialization
 
 Pattern:
