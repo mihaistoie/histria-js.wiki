@@ -54,9 +54,9 @@ Pattern:
         {
             "engine": {
                 "properties": [
+                    "id",
                     "code"
                 ]
-
             }
         }
     ]
@@ -67,6 +67,7 @@ Result:
 {
     "name": "Renault Clio III",
     "engine": {
+        "id": 255,
         "code": "FDX15PIU"
     }
 }
