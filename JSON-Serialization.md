@@ -52,12 +52,11 @@ Pattern:
     "properties": [
         "name",
         {
-            "engine": {
-                "properties": [
-                    "id",
-                    "code"
-                ]
-            }
+            "engine": "engine",
+            "properties": [
+                "id",
+                "code"
+            ]
         }
     ]
 }
