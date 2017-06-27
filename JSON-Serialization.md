@@ -124,6 +124,9 @@ Result:
 
 ## One to many composition
 
+### Class Diagram
+![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/customer-addresses.png)
+### Data
 
 
 
