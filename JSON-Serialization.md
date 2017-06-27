@@ -44,3 +44,34 @@ Result:
 
 ```
 
+***
+
+Pattern:
+```json
+{
+    "properties": [
+        "name",
+        {
+            "engine": {
+                "properties": [
+                    "code"
+                ]
+
+            }
+        }
+    ]
+}
+```
+Result: 
+```json
+{
+    "name": "Renault Clio III",
+    "engine": {
+        "code": "FDX15PIU"
+    }
+}
+
+```
+
+
+
