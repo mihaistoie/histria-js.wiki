@@ -9,9 +9,9 @@
 {
     "id": 100,
     "name": "Renault Clio III",
-    "engineId": 255,
     "engine": {
         "id": 255,
+        "carId": 100,
         "code": "FDX15PIU"
     } 
 }
@@ -25,7 +25,7 @@ Pattern:
     "properties": [
         "id",
         "name",
-        { "engineId": "engineId" }
+        { "engineId": "engine.id" }
         { "engineCode": "engine.code" }
     ]
 }
