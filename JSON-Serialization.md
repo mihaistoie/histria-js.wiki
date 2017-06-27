@@ -3,6 +3,7 @@
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/car-engine.png)
 ### JSON Serialization
 
+Pattern:
 ```json
 {
     "properties": [
@@ -12,5 +13,15 @@
         { "engineCode": "engine.code" }
     ]
 }
+```
+Result: 
+```json
+{
+    "id": 100,
+    "name": "Renault Clio III",
+    "engineId": 255,
+    "engineCode": "FDX15PIU"
+}
+
 ```
 
