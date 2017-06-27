@@ -20,7 +20,7 @@
 
 ### JSON Serialization
 
-Pattern:
+Pattern (for engine):
 ```json
 {
     "properties": [
@@ -43,7 +43,7 @@ Result:
 
 ***
 
-Pattern:
+Pattern (for engine):
 ```json
 {
     "properties": [
@@ -63,7 +63,7 @@ Result:
 
 ***
 
-Pattern:
+Pattern (for engine):
 ```json
 {
     "properties": [
@@ -93,7 +93,7 @@ Result:
 
 ***
 
-Pattern:
+Pattern (for engine):
 ```json
 {
     "properties": [
