@@ -52,7 +52,7 @@ Pattern:
     "properties": [
         "name",
         {
-            "engine": "engine",
+            "engineInfo": "engine",
             "properties": [
                 "id",
                 "code"
@@ -65,7 +65,7 @@ Result:
 ```json
 {
     "name": "Renault Clio III",
-    "engine": {
+    "engineInfo": {
         "id": 255,
         "code": "FDX15PIU"
     }
