@@ -122,7 +122,7 @@ Result:
 }
 ```
 
-## One to one many composition
+## One to many composition
 
 
 
