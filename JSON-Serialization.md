@@ -74,4 +74,37 @@ Result:
 ```
 
 
+***
+
+Pattern:
+```json
+{
+    "properties": [
+        "name",
+        {
+            "engine": "engine",
+            "$ref": '#/definitions/engine'
+        }
+    ],
+    "definitions" : {
+        "properties": [
+            "id",
+            "code"
+        ]
+    }
+}
+```
+Result: 
+```json
+{
+    "name": "Renault Clio III",
+    "engine": {
+        "id": 255,
+        "code": "FDX15PIU"
+    }
+}
+```
+
+
+
 
