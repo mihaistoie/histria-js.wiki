@@ -1,4 +1,5 @@
 * [One to one composition](#one-to-one-composition)
+* [One to many composition](#one-to-many-composition)
 
 ## One to one composition
 ### Class Diagram
