@@ -278,10 +278,8 @@ Result:
 ## Complex case: Tree Relationship
 
 ### Class Diagram
-![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/employee-departament.png)
+![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/tree.png)
 ### Data
-
-Employee
 
 ```json
 {
@@ -293,20 +291,9 @@ Employee
 }
 ```
 
-Department
-
-```json
-{
-    "id": 50,
-    "title": "Research and development",
-    "code": "R&D"  
-}
-```
-
-
 ### JSON Serialization
 
-Pattern for Employee: 
+Pattern for Tree: 
 ```json
 {
     "properties": [
