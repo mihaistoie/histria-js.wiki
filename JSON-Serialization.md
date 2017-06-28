@@ -315,12 +315,23 @@ Pattern for Tree:
 ```json
 {
     "properties": [
-        "fullName",
-        "lastName",
-        "departmentId",
-        { "departmentCode": "department.code" },
-        { "departmentTitle": "department.title" }
-    ]
+        "name",
+        {
+            "leafs": "leafs",
+            "$ref": "#/definitions/tree"
+        }
+    ],
+    "definitions": {
+        "tree": {
+            "properties": [
+                "name",
+                {
+                    "leafs": "leafs",
+                    "$ref": "#/definitions/tree"
+                }
+            ]
+        }
+    }
 }
 ```
 
