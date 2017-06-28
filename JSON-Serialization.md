@@ -242,4 +242,36 @@ Result:
 }
 ```
 ***
+Pattern for Employee: 
+```json
+{
+    "properties": [
+        "fullName",
+        "lastName",
+        "departmentId",
+        { "department": "department" 
+            "properties": [
+                "code",
+                "title"
+            ]
+        }
+    ]
+}
+
+```
+
+Result: 
+```json
+{
+    "firstName": "Mihai",
+    "lastName": "STOIE",
+    "departmentId": 50,
+    "department": {
+        "title": "Research and development",
+        "code":"R&D",
+    }
+}
+```
+***
+
 ## Complex case: Tree Relationship
