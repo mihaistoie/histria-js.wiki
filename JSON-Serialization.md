@@ -288,17 +288,19 @@ Result:
     "leafs": [
         {
             "id": 2,
+            "parentId": 1,
             "name": "California",
             "leafs": [
-                { "id": 4, "name": "San Francisco" },
-                { "id": 5, "name": "Los Angeles", }
+                { "id": 4, "name": "San Francisco", "parentId": 2 },
+                { "id": 5, "name": "Los Angeles", "parentId": 2 }
             ]
         },
         {
             "id": 6,
+            "parentId": 1,
             "name": "Illinois",
             "leafs": [
-                { "id": 7, "name": "Chicago" },
+                { "id": 7, "name": "Chicago", "parentId": 6 },
             ]
         }
 
