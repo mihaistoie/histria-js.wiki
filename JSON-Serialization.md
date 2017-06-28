@@ -173,6 +173,15 @@ Pattern (for ViewOfCustomer):
 
 Result: 
 ```json
+{
+    "fullName": "John DOE",
+    "firstName": "John",
+    "lastName": "DOE",
+    "adresses": [
+        { "country": "France", "city": "Paris" },
+        { "country": "USA", "city": "New York" }
+    ]
+}
 ```
 ***
 
