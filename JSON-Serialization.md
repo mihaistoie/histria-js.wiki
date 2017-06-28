@@ -104,10 +104,12 @@ Pattern (for engine):
         }
     ],
     "definitions" : {
-        "properties": [
-            "id",
-            "code"
-        ]
+        "engine": {
+            "properties": [
+                "id",
+                "code"
+            ]
+        }
     }
 }
 ```
@@ -148,8 +150,27 @@ Result:
 
 Pattern (for ViewOfCustomer):
 ```json
+{
+    "properties": [
+        "fullName",
+        "customer.firstName",
+        "customer.lastName",
+        {
+            "addresses": "customer.addresses",
+            "$ref": "#/definitions/address"
+        }
+    ],
+    "definitions": {
+        "address": {
+            "properties": [
+                "country",
+                "city"
+            ]
+        }
+    }
+}
 ```
-```
+
 Result: 
 ```json
 ```
