@@ -283,11 +283,27 @@ Result:
 
 ```json
 {
-    "id": 100,
-    "firstName": "Mihai",
-    "lastName": "STOIE",
-    "departementId": 50
-   
+    "id": 1,
+    "name": "USA",
+    "leafs": [
+        {
+            "id": 2,
+            "name": "California",
+            "leafs": [
+                { "id": 4, "name": "San Francisco" },
+                { "id": 5, "name": "Los Angeles", }
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Illinois",
+            "leafs": [
+                { "id": 7, "name": "Chicago" },
+            ]
+        }
+
+    ]
+
 }
 ```
 
