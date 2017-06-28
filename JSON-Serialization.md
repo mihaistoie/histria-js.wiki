@@ -121,6 +121,7 @@ Result:
     }
 }
 ```
+***
 
 ## One to many composition
 
@@ -143,5 +144,15 @@ Result:
     }
 }
 ```
+### JSON Serialization
+
+Pattern (for ViewOfCustomer):
+```json
+```
+```
+Result: 
+```json
+```
+***
 
 
