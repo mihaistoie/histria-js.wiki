@@ -276,3 +276,57 @@ Result:
 ***
 
 ## Complex case: Tree Relationship
+
+### Class Diagram
+![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/employee-departament.png)
+### Data
+
+Employee
+
+```json
+{
+    "id": 100,
+    "firstName": "Mihai",
+    "lastName": "STOIE",
+    "departementId": 50
+   
+}
+```
+
+Department
+
+```json
+{
+    "id": 50,
+    "title": "Research and development",
+    "code": "R&D"  
+}
+```
+
+
+### JSON Serialization
+
+Pattern for Employee: 
+```json
+{
+    "properties": [
+        "fullName",
+        "lastName",
+        "departmentId",
+        { "departmentCode": "department.code" },
+        { "departmentTitle": "department.title" }
+    ]
+}
+```
+
+Result: 
+```json
+{
+    "firstName": "Mihai",
+    "lastName": "STOIE",
+    "departmentId": 50,
+    "departmentTitle": "Research and development",
+    "departmentCode": "R&D"  
+}
+```
+***
