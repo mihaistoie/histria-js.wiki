@@ -249,7 +249,8 @@ Pattern for Employee:
         "fullName",
         "lastName",
         "departmentId",
-        { "department": "department" 
+        { 
+            "department": "department", 
             "properties": [
                 "code",
                 "title"
