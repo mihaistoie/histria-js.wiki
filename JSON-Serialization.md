@@ -204,7 +204,7 @@ Employee
 }
 ```
 
-Departement
+Department
 
 ```json
 {
@@ -216,4 +216,16 @@ Departement
 
 
 ### JSON Serialization
+
+```json
+{
+    "properties": [
+        "fullName",
+        "lastName",
+        "departmentId",
+        { "departmentCode": "department.code" },
+        { "departmentTitle": "department.title" }
+    ]
+}
+```
 
