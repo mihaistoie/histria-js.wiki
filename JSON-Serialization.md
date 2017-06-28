@@ -217,6 +217,7 @@ Department
 
 ### JSON Serialization
 
+Pattern for Employee: 
 ```json
 {
     "properties": [
@@ -228,4 +229,17 @@ Department
     ]
 }
 ```
+
+Result: 
+```json
+{
+    "firstName": "Mihai",
+    "lastName": "STOIE",
+    "departmentId": 50,
+    "departmentTitle": "Research and development",
+    "departmentCode": "R&D"  
+    ]
+}
+```
+***
 
