@@ -238,7 +238,6 @@ Result:
     "departmentId": 50,
     "departmentTitle": "Research and development",
     "departmentCode": "R&D"  
-    ]
 }
 ```
 ***
