@@ -338,11 +338,23 @@ Pattern for Tree:
 Result: 
 ```json
 {
-    "firstName": "Mihai",
-    "lastName": "STOIE",
-    "departmentId": 50,
-    "departmentTitle": "Research and development",
-    "departmentCode": "R&D"  
+    "name": "USA",
+    "leafs": [
+        {
+            "name": "California",
+            "leafs": [
+                { "name": "San Francisco" },
+                { "name": "Los Angeles" }
+            ]
+        },
+        {
+            "name": "Illinois",
+            "leafs": [
+                { "name": "Chicago" },
+            ]
+        }
+
+    ]
 }
 ```
 ***
