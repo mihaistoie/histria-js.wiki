@@ -133,12 +133,12 @@ Result:
     "fullName": "John DOE",
     "customerId": 300,
     "customer": {
-        "id": "300",
+        "id": 300,
         "firstName": "John",
         "lastName": "DOE",
         "adresses": [
-            { "id": 1, "country": "France", "city": "Paris", "street": "Avenue des Champs-Élysées" },
-            { "id": 2, "country": "USA", "city": "New York", "street": "South Sherman" }
+            { "id": 1, "country": "France", "city": "Paris", "street": "Avenue des Champs-Élysées", "customerId": 300 },
+            { "id": 2, "country": "USA", "city": "New York", "street": "South Sherman", "customerId": 300 }
         ]
     }
 }
