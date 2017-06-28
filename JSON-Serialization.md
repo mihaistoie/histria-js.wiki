@@ -1,7 +1,7 @@
 * [One to one composition](#one-to-one-composition)
 * [One to many composition](#one-to-many-composition)
 * [One to one reference](#one-to-one-reference)
-* [Complex ](#one-to-one-reference)
+* [Complex case: Tree Relationship](#one-to-one-reference)
 
 ## One to one composition
 ### Class Diagram
@@ -242,4 +242,4 @@ Result:
 }
 ```
 ***
-
+## Complex case: Tree Relationship
