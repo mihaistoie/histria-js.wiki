@@ -127,6 +127,21 @@ Result:
 ### Class Diagram
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/customer-addresses.png)
 ### Data
-
+```json
+{
+    "id": 111,
+    "fullName": "John DOE",
+    "customerId": 300,
+    "customer": {
+        "id": "300",
+        "firstName": "John",
+        "lastName": "DOE",
+        "adresses": [
+            { "id": 1, "country": "France", "city": "Paris", "street": "Avenue des Champs-Élysées" },
+            { "id": 2, "country": "USA", "city": "New York", "street": "South Sherman" }
+        ]
+    }
+}
+```
 
 
