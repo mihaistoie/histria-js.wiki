@@ -350,7 +350,7 @@ Result:
         {
             "name": "Illinois",
             "leafs": [
-                { "name": "Chicago" },
+                { "name": "Chicago" }
             ]
         }
 
@@ -393,7 +393,7 @@ Result:
         {
             "name": "Illinois",
             "leafs": [
-                { "name": "Chicago" },
+                { "name": "Chicago" }
             ]
         }
 
