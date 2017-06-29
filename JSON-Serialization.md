@@ -358,3 +358,47 @@ Result:
 }
 ```
 ***
+Pattern for Tree: 
+```json
+{
+    "allOf": [
+        {  "$ref": "#/definitions/tree" }
+    ],
+    "definitions": {
+        "tree": {
+            "properties": [
+                "name",
+                {
+                    "leafs": "leafs",
+                    "$ref": "#/definitions/tree"
+                }
+            ]
+        }
+    }
+}
+```
+
+Result: 
+```json
+{
+    "name": "USA",
+    "leafs": [
+        {
+            "name": "California",
+            "leafs": [
+                { "name": "San Francisco" },
+                { "name": "Los Angeles" }
+            ]
+        },
+        {
+            "name": "Illinois",
+            "leafs": [
+                { "name": "Chicago" },
+            ]
+        }
+
+    ]
+}
+```
+***
+
