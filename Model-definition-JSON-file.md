@@ -73,7 +73,7 @@ By default Histria adds `"id": {"type": "number", "generated": true}`.
 | string  | stream  | BLOB property|
 
 ## Relations
-The relations key defines relationships between models through a JSON object. See [Modeling Model Relationships] (./Modeling-Model-Relationships) for details.
+The relations key defines relationships between models through a JSON object. See [Modeling Model Relationships](./Modeling-Model-Relationships) for details.
 
 
 ## Methods
