@@ -93,5 +93,5 @@
 }
 ```
 
-[Back to Modeling Entity Relationships](./Modeling-Entity-Relationships)
+[Back to Modeling Model Relationships](./Modeling-Model-Relationships)
 
