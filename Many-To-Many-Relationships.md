@@ -4,4 +4,4 @@ Declare an associative entity to hold the necessary information for this relatio
 
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/user-userapp-application.png)
 
-[Back to Modeling Entity Relationships](./Modeling-Entity-Relationships)
+[Back to Modeling Model Relationships](./Modeling-Model-Relationships)
