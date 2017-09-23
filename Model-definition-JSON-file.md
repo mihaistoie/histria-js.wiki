@@ -29,6 +29,8 @@ Default value : `["id"]`
 
 ## Indexes
 
+## Relations
+
 ## Properties
 
 ## Methods
