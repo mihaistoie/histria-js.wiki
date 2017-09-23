@@ -1,3 +1,7 @@
+#Model definition JSON file
+
+The model JSON file declaratively defines a Histria model
+ 
 ## Structure
 {
    "name": "Customer",
