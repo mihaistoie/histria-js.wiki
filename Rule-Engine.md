@@ -8,8 +8,10 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
 Histria is a declarative, rule based, coding environment.
 
 * [Business Rules](./Business-Rules)
-* [Interface Rules](./Interface-Rules)
-* [Event-Triggered Rules](./Rule-triggers)
-* [Avanced Rule Programming](./Avanced-Rule-Programming)
+* Interface Rules
+* Event-Triggered Rules
+* Avanced Rule Programming
+
+
 
 
