@@ -29,8 +29,6 @@ Default value : `["id"]`
 
 ## Indexes
 
-## Relations
-
 ## Properties
 The properties key defines one or more  properties.
 
@@ -73,6 +71,8 @@ By default Histria adds `"id": {"type": "number", "generated": true}`.
 | string  | date  | Date|
 | string  | date-time  | Date Time|
 | string  | stream  | BLOB property|
+
+## Relations
 
 ## Methods
 
