@@ -15,7 +15,7 @@ File `order.json` :
 ```json
 {
     "type": "object",
-    "name": Order",
+    "name": "Order",
     "nameSpace": "view-avanced",
     "properties": {
         "totalAmount": {
