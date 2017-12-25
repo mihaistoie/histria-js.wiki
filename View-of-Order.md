@@ -3,6 +3,11 @@
 * [Declaring OrderItem Entity](View-of-Order#declaring-orderitem-entity)
 * [Declaring the View of OrderItem](View-of-Order#declaring-the-view-of-orderitem)
 * [Declaring the View of Order](View-of-Order#declaring-the-view-of-order)
+* [Hooks](View-of-Order#hooks)
+* [Json Serialization for view of Order](View-of-Order#declaring-the-view-of-order)
+
+
+## Json Serialization for view of Order
 
 ## Class diagram
 
@@ -113,7 +118,7 @@ File `order-view.json` :
 
 
 
-```
+
 ## Json Serialization for view of Order
 
 Pattern :
