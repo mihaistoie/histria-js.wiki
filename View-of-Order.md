@@ -20,9 +20,8 @@ File `order.json` :
     "name": "Order",
     "nameSpace": "view-avanced",
     "properties": {
-        "totalAmount": {
-            "type": "number",
-            "default": 0
+         "orderReference": {
+            "type": "string"
         }
     },
     "relations": {
@@ -71,6 +70,10 @@ File `orderitem-view.json` :
     "view": true,
     "nameSpace": "view-avanced",
     "properties": {
+        "amount": {
+            "type": "number",
+            "default": 0
+        }
     },
     "relations": {
         "orderItem": {
@@ -93,7 +96,11 @@ File `order-view.json` :
     "type": "object",
     "view": true,
     "nameSpace": "view-avanced",
-    "properties": {},
+    "properties": {
+       "totalAmount": {
+            "type": "number"
+        }
+    },
     "relations": {
         "order": {
             "type": "hasOne",
@@ -113,7 +120,7 @@ File `order-view.json` :
 ```
 ## Hooks
 
-The `hooks` section allows you to instantiate a view for each instance of a relationship.
+The `hooks` section: For each instance of a relationship the framework histria-js will instantiate (automatically) a view.
 
 
 ## Json Serialization for view of Order
@@ -122,9 +129,9 @@ Pattern :
 ```json
 {
     "properties": [
-        "fullName",
-        "customer.firstName",
-        "customer.lastName"
+        "totalAmount",
+        "order.orderReference"
+
     ]
 }
 ```
