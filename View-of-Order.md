@@ -70,9 +70,8 @@ File `orderitem-view.json` :
     "view": true,
     "nameSpace": "view-avanced",
     "properties": {
-        "amount": {
-            "type": "number",
-            "default": 0
+        "available": {
+            "type": "number
         }
     },
     "relations": {
