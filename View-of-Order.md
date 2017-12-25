@@ -113,7 +113,7 @@ File `order-view.json` :
 ```
 ## Hooks
 
-
+The `hooks` section allows you to instantiate a view for each instance of a relationship.
 
 
 ## Json Serialization for view of Order
