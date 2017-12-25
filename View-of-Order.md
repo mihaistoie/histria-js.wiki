@@ -1,7 +1,6 @@
 * [Class Diagram](View-of-Order#class-diagram)
 * [Declaring Order Entity](View-of-Order#declaring-order-entity)
 * [Declaring OrderItem Entity](View-of-Order#declaring-orderitem-entity)
-
 * [Declaring the view of Customer](View-of-Order#declaring-the-view-of-customer)
 * [Coding the rule that calculate "Full name"](View-of-Order#coding-the-rule-that-calculate-full-name)
 * [Json Serialization for view of Customer](View-of-Order#json-serialization-for-view-of-customer)
