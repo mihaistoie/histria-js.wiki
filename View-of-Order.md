@@ -14,17 +14,21 @@ File `order.json` :
 
 ```json
 {
-    "name": "customer",
     "type": "object",
-    "nameSpace": "customer-view-sample",
+    "name": Order",
+    "nameSpace": "view-avanced",
     "properties": {
-        "firstName": {
-            "title": "First Name",
-            "type": "string"
-        },
-        "lastName": {
-            "title": "Last Name",
-            "type": "string"
+        "totalAmount": {
+            "type": "number",
+            "default": 0
+        }
+    },
+    "relations": {
+        "items": {
+            "type": "hasMany",
+            "model": "OrderItem",
+            "aggregationKind": "composite",
+            "invRel": "order"
         }
     }
 }
