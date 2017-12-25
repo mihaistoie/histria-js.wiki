@@ -1,5 +1,5 @@
 * [Class Diagram](View-of-Order#class-diagram)
-* [Declaring Orderentity](View-of-Order#declaring-customer-entity)
+* [Declaring Order Entity](View-of-Order#declaring-customer-entity)
 * [Declaring the view of Customer](View-of-Order#declaring-the-view-of-customer)
 * [Coding the rule that calculate "Full name"](View-of-Order#coding-the-rule-that-calculate-full-name)
 * [Json Serialization for view of Customer](View-of-Order#json-serialization-for-view-of-customer)
@@ -8,7 +8,7 @@
 
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/view-order-avanced.png)
 
-## Declaring Order entity
+## Declaring Order Entity
 
 File `order.json` :
 
