@@ -59,32 +59,24 @@ File `orderitem.json` :
     }
 }
 ```
-## Declaring the view of Customer
+## Declaring the view of OrderItem
 
-File `customer-view.json` :
+File `orderitem-view.json` :
 
 ```json
 {
-    "name": "customerView",
+    "name": "OrderItemView",
     "type": "object",
     "view": true,
-    "nameSpace": "customer-view-sample",
+    "nameSpace": "view-avanced",
     "properties": {
-        "fullName": {
-            "title": "FullName Name",
-            "type": "string"
-        }
     },
     "relations": {
-        "customer": {
+        "orderItem": {
+            "default": true,
             "type": "hasOne",
-            "model": "customer",
+            "model": "OrderItem",
             "aggregationKind": "composite"
-        }
-    },
-    "states": {
-        "fullName": {
-            "isReadOnly": true
         }
     }
 }
