@@ -2,7 +2,7 @@
 * [Declaring Order Entity](View-of-Order#declaring-order-entity)
 * [Declaring OrderItem Entity](View-of-Order#declaring-orderitem-entity)
 * [Declaring the View of OrderItem](View-of-Order#declaring-the-view-of-orderitem)
-* [Declaring the View of Order(View-of-Order#declaring-the-view-of-order)
+* [Declaring the View of Order](View-of-Order#declaring-the-view-of-order)
 
 ## Class diagram
 
@@ -78,6 +78,35 @@ File `orderitem-view.json` :
             "aggregationKind": "composite"
         }
     }
+}
+```
+
+## Declaring the View of Order
+
+File `order-view.json` :
+
+```json
+{
+    "name": "OrderView",
+    "type": "object",
+    "view": true,
+    "nameSpace": "view-avanced",
+    "properties": {},
+    "relations": {
+        "order": {
+            "type": "hasOne",
+            "model": "Order",
+            "aggregationKind": "composite"
+        }
+    },
+    "hooks": [
+        {
+            "type": "factory",
+            "property": "order.items",
+            "model": "OrderItemView",
+            "relation": "orderItem"
+        }
+    ]
 }
 ```
 
