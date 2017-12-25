@@ -6,9 +6,6 @@
 * [Hooks](View-of-Order#hooks)
 * [Json Serialization for view of Order](View-of-Order#json-serialization-for-view-of-order)
 
-
-## Json Serialization for view of Order
-
 ## Class diagram
 
 ![Class Diagram](https://raw.github.com/mihaistoie/histria-js/master/img/view-order-avanced.png)
