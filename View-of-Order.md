@@ -4,7 +4,7 @@
 * [Declaring the View of OrderItem](View-of-Order#declaring-the-view-of-orderitem)
 * [Declaring the View of Order](View-of-Order#declaring-the-view-of-order)
 * [Hooks](View-of-Order#hooks)
-* [Json Serialization for view of Order](View-of-Order#json-serialization-for-view-of-order)
+* [TODO Json Serialization for view of Order](View-of-Order#json-serialization-for-view-of-order)
 
 ## Class diagram
 
@@ -71,7 +71,7 @@ File `orderitem-view.json` :
     "nameSpace": "view-avanced",
     "properties": {
         "available": {
-            "type": "number
+            "type": "number"
         }
     },
     "relations": {
@@ -149,19 +149,13 @@ Pattern :
 Example of serialization: 
 
 ```typescript
-let viewOfCustomer = await transaction.create<CustomerView>(CustomerView);
-let customer = await transaction.create<Customer>(Customer);
-await viewOfCustomer.setCustomer(customer);
-await customer.setFirstName('John');
-await customer.setLastName('Doe');
+// TODO
+
 ``` 
 Serialization of `viewOfCustomer`:
 
 ```json
 {
-    "fullName": "John DOE",
-    "firstName": "John",
-    "lastName": "Doe"
 }
 ``` 
 See [Json serialization by example](./JSON-Serialization) 
