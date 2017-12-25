@@ -1,5 +1,5 @@
 * [Class Diagram](View-of-Order#class-diagram)
-* [Declaring Order Entity](View-of-Order#declaring-customer-entity)
+* [Declaring Order Entity](View-of-Order#declaring-order-entity)
 * [Declaring the view of Customer](View-of-Order#declaring-the-view-of-customer)
 * [Coding the rule that calculate "Full name"](View-of-Order#coding-the-rule-that-calculate-full-name)
 * [Json Serialization for view of Customer](View-of-Order#json-serialization-for-view-of-customer)
@@ -29,6 +29,31 @@ File `order.json` :
             "model": "OrderItem",
             "aggregationKind": "composite",
             "invRel": "order"
+        }
+    }
+}
+```
+## Declaring OrderItem Entity
+
+File `orderitem.json` :
+
+```json
+{
+    "type": "object",
+    "name": "OrderItem",
+    "nameSpace": "view-avanced",
+    "properties": {
+        "amount": {
+            "type": "number",
+            "default": 0
+        }
+    },
+    "relations": {
+        "order": {
+            "type": "belongsTo",
+            "model": "Order",
+            "aggregationKind": "composite",
+            "invRel": "items"
         }
     }
 }
