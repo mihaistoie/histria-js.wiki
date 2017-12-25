@@ -130,8 +130,19 @@ Pattern :
     "properties": [
         "totalAmount",
         "order.orderReference"
-
-    ]
+        {
+            "items": "order.items",
+            "$ref": "#/definitions/item"
+        }
+    ],
+    "definitions" : {
+        "item": {
+            "properties": [
+                "available",
+                "orderItem.amount"
+            ]
+        }
+    }
 }
 ```
 
